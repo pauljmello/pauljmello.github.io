@@ -22,6 +22,7 @@ See [all projects](https://pauljmello.github.io/all-projects.html) for the full 
 
 ## Publications
 
+- **[SLUICE: FLOPs-Aware Layer Balancing for Pruning at Initialization Under Extreme Sparsities](https://pauljmello.github.io/assets/pdfs/SLUICE%20FLOPs-Aware%20Layer%20Balancing%20for%20Pruning%20at%20Initialization%20Under%20Extreme%20Sparsities.pdf)** — IEEE Big Data, 2026
 - **[An Exploration of Information Processing in Diffusion Models](https://pauljmello.github.io/assets/pdfs/An%20Exploration%20of%20Information%20Processing%20in%20Diffusion%20Models.pdf)** — Master's Thesis, 2024
 - **[Multi-Resolution Diffusion for Privacy-Sensitive Recommender Systems](https://ieeexplore.ieee.org/document/10497577)** — IEEE, 2024
 
