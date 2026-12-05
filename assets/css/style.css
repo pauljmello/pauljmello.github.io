@@ -579,6 +579,14 @@ p {
 .chip-thesis        { background: #334155; color: #fff; }  /* Slate (slate-700) */
 .chip-ieee          { background: #1e3a8a; color: #fff; }  /* Navy (blue-900) */
 
+/* Two-tag works: two separate chips, kind first, then topic. The wrapper keeps them
+   together on the left of the meta row, which spreads its children apart. */
+.chip-pair {
+    display: inline-flex;
+    gap: 6px;
+    white-space: nowrap;
+}
+
 /* ---- Item card grid ---- */
 .item-grid {
     display: grid;

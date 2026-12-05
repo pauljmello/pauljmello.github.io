@@ -731,8 +731,10 @@
             });
             var showAll = (allBtn && allBtn.classList.contains('active')) || activeTypes.length === 0;
             cards.forEach(function (card) {
-                var t = card.dataset.type;
-                card.style.display = (showAll || activeTypes.indexOf(t) !== -1) ? '' : 'none';
+                // A card may carry two tags ("ieee research"); it shows if any of them is active.
+                var tags = card.dataset.type.split(' ');
+                var match = tags.some(function (t) { return activeTypes.indexOf(t) !== -1; });
+                card.style.display = (showAll || match) ? '' : 'none';
             });
         }
 
