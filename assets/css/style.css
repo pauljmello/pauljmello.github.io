@@ -7,7 +7,7 @@
    TABLE OF CONTENTS
      1. Reset + base
      2. Layout (container, columns, header, footer)
-     3. Navigation (links wrap on phones)
+     3. Navigation (one row, tighter on phones)
      4. Profile + research interests (left column)
      5. Section + list base styling (right column)
      6. Education list
@@ -536,12 +536,12 @@ p {
     white-space: nowrap;
 }
 
-/* Chip colors — shades of blue, all solid filled with white text */
+/* Chip colors — shades of blue, all solid filled with white text at 4.5:1 contrast or better */
 .chip-research      { background: #2563eb; color: #fff; }  /* Bright Blue (blue-600) */
-.chip-implementation{ background: #3d6a9e; color: #fff; }
-.chip-review        { background: #0369a1; color: #fff; }
+.chip-implementation{ background: #3d6a9e; color: #fff; }  /* Steel Blue */
+.chip-review        { background: #0369a1; color: #fff; }  /* Sky Blue (sky-700) */
 .chip-thoughts      { background: #2c5282; color: #fff; }  /* Ink Blue */
-.chip-preprint      { background: #1e40af; color: #fff; }
+.chip-preprint      { background: #1e40af; color: #fff; }  /* Deep Blue (blue-800) */
 .chip-thesis        { background: #334155; color: #fff; }  /* Slate (slate-700) */
 .chip-ieee          { background: #1e3a8a; color: #fff; }  /* Navy (blue-900) */
 
