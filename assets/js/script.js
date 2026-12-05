@@ -1,14 +1,4 @@
 (function () {
-    var menuIcon = document.getElementById('menu-icon');
-    var navLinks = document.getElementById('nav-links');
-    if (menuIcon && navLinks) {
-        menuIcon.addEventListener('click', function () {
-            navLinks.classList.toggle('show-menu');
-        });
-    }
-})();
-
-(function () {
     var colorDepth = window.screen.colorDepth || 24;
     var lowResolution = window.screen.width < 1280 || window.screen.height < 720;
     var lowColorDepth = colorDepth < 24;
@@ -721,6 +711,19 @@
         if (!grid) return;
         var cards = grid.querySelectorAll('[data-type]');
         var allBtn = row.querySelector('button[data-type="all"]');
+
+        // Counts come from the cards, so adding a card never means editing a number.
+        buttons.forEach(function (b) {
+            if (b === allBtn) {
+                b.textContent = 'All (' + cards.length + ')';
+                return;
+            }
+            var n = 0;
+            cards.forEach(function (card) {
+                if (card.dataset.type.split(' ').indexOf(b.dataset.type) !== -1) n++;
+            });
+            b.appendChild(document.createTextNode(' ' + n));
+        });
 
         function apply() {
             var activeTypes = [];

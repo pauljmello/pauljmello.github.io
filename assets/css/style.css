@@ -7,7 +7,7 @@
    TABLE OF CONTENTS
      1. Reset + base
      2. Layout (container, columns, header, footer)
-     3. Navigation (incl. mobile hamburger)
+     3. Navigation (links wrap on phones)
      4. Profile + research interests (left column)
      5. Section + list base styling (right column)
      6. Education list
@@ -88,49 +88,6 @@ nav ul li.active a::after {
     width: 100%;
 }
 
-/* Hamburger Menu Icon */
-.menu-icon {
-    display: none;
-    font-size: 2rem;
-    cursor: pointer;
-}
-
-/* Responsive Styles for Mobile */
-@media (max-width: 1100px) {
-    .menu-icon {
-        display: block;
-        color: #333;
-        text-align: right;
-        margin-right: 20px;
-    }
-
-    nav ul {
-        flex-direction: column;
-        align-items: flex-start;
-        display: none;
-    }
-
-    nav ul.show-menu {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        width: 100%;
-    }
-
-    nav ul li {
-        width: 100%;
-        text-align: left;
-        margin: 0;
-    }
-
-    nav ul li a {
-        display: block;
-        width: 100%;
-        padding: 15px;
-        border-bottom: 1px solid #eaeaea;
-    }
-}
-
 /* Main Content Section */
 .main-content {
     display: flex;
@@ -183,6 +140,13 @@ nav ul li.active a::after {
     margin: 0 auto;
     object-fit: cover;
     border: 2px solid #0055aa;
+}
+
+/* Stacked layout: keep the photo small so the name is on the first screen */
+@media (max-width: 1100px) {
+    .profile-picture img {
+        max-width: 220px;
+    }
 }
 
 /* Profile Details */
@@ -496,8 +460,10 @@ p {
     margin-bottom: 24px;
 }
 
-.section-intro h2 {
-    margin-bottom: 8px;
+.section-intro h1 {
+    font-size: 1.5rem;
+    margin: 2rem 0 8px;
+    color: #007acc;
 }
 
 .section-intro p {
@@ -572,10 +538,10 @@ p {
 
 /* Chip colors — shades of blue, all solid filled with white text */
 .chip-research      { background: #2563eb; color: #fff; }  /* Bright Blue (blue-600) */
-.chip-implementation{ background: #0891b2; color: #fff; }  /* Cyan-Blue (cyan-700) */
-.chip-review        { background: #0ea5e9; color: #fff; }  /* Sky Blue (sky-500) */
-.chip-thoughts      { background: #4f46e5; color: #fff; }  /* Indigo (indigo-600) */
-.chip-preprint      { background: #06b6d4; color: #fff; }  /* Cyan (cyan-500) */
+.chip-implementation{ background: #3d6a9e; color: #fff; }
+.chip-review        { background: #0369a1; color: #fff; }
+.chip-thoughts      { background: #2c5282; color: #fff; }  /* Ink Blue */
+.chip-preprint      { background: #1e40af; color: #fff; }
 .chip-thesis        { background: #334155; color: #fff; }  /* Slate (slate-700) */
 .chip-ieee          { background: #1e3a8a; color: #fff; }  /* Navy (blue-900) */
 
@@ -662,7 +628,7 @@ p {
 
 .item-card-meta .date {
     position: static;
-    color: #888;
+    color: #767676;
     font-size: 0.85rem;
     font-style: italic;
     margin: 0;
@@ -901,13 +867,19 @@ p {
         font-size: 1.3rem;
     }
 
-    .section-intro h2 {
+    .section-intro h1 {
         font-size: 1.4rem;
     }
 
+    nav ul {
+        gap: 0 2px;
+    }
+
+    /* Sized so all five links fit one row on phones 360px wide and up */
     nav ul li a {
-        padding: 12px 15px;
-        font-size: 0.95rem;
+        display: inline-block;
+        padding: 8px 5px;
+        font-size: 0.82rem;
     }
 
     footer .social-links {

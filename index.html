@@ -13,8 +13,9 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://pauljmello.github.io/">
     <meta property="og:image" content="https://pauljmello.github.io/assets/images/paul%20photo.jpg">
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="icon" href="assets/images/neural-network.png" type="image/x-icon">
+    <link rel="icon" href="assets/images/neural-network.png" type="image/png">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -67,9 +68,6 @@
     <header>
         <div class="container">
             <nav>
-                <div class="menu-icon" id="menu-icon">
-                    &#9776;
-                </div>
                 <ul id="nav-links">
                     <li class="active"><a href="index.html">Home</a></li>
                     <li><a href="all-publications.html">Publications</a></li>
@@ -199,20 +197,18 @@
                 <section id="projects" class="section section-preview">
                     <h2>Projects</h2>
                     <ul class="item-grid">
-                        <li class="item-card pub-card" data-type="ieee research">
-                            <div class="item-card-thumb" data-template="bottleneck"></div>
+                        <li class="item-card" data-type="preprint research">
+                            <div class="item-card-thumb" data-template="dots"></div>
                             <div class="item-card-body">
                                 <div class="item-card-meta">
-                                    <span class="chip-pair"><span class="chip chip-ieee">IEEE</span><span class="chip chip-research">Research</span></span>
-                                    <span class="date">Nov 20, 2026</span>
+                                    <span class="chip-pair"><span class="chip chip-preprint">Pre-Print</span><span class="chip chip-research">Research</span></span>
+                                    <span class="date">Jun 14, 2026</span>
                                 </div>
-                                <h3>SLUICE: FLOPs-Aware Layer Balancing for Pruning at Initialization Under Extreme Sparsities</h3>
-                                <p class="authors"><strong>Mello</strong> et al. <span class="author-role">1st Author</span></p>
-                                <p class="venue">IEEE Big Data Conference 2026</p>
-                                <p class="summary">FLOPs-aware layer balancing for pruning at initialization under extreme sparsities.</p>
+                                <h3>A Comparison of HGSADC vs ACS on the Site-Dependent Vehicle Routing Problem</h3>
+                                <p class="summary">Comparing HGSADC and ant colony metaheuristics on the site-dependent vehicle routing problem.</p>
                                 <div class="item-card-links">
-                                    <a href="assets/pdfs/SLUICE%20FLOPs-Aware%20Layer%20Balancing%20for%20Pruning%20at%20Initialization%20Under%20Extreme%20Sparsities.pdf" target="_blank">Read Publication &rarr;</a>
-                                    <a href="https://github.com/pauljmello/SLUICE" target="_blank" class="secondary">View Code &rarr;</a>
+                                    <a href="assets/pdfs/%5BPre-Print%5D%20A%20Comparison%20of%20HGSADC%20vs%20ACS%20on%20the%20Site%20Dependent%20Vehicle%20Routing%20Problem.pdf" target="_blank">Read Report &rarr;</a>
+                                    <a href="https://github.com/pauljmello/HGSADC-vs-ACS-on-SDVRP" target="_blank" class="secondary">View Code &rarr;</a>
                                 </div>
                             </div>
                         </li>
@@ -251,23 +247,6 @@
                 <section id="writings" class="section section-preview">
                     <h2>Writings</h2>
                     <ul class="item-grid">
-                        <li class="item-card pub-card" data-type="ieee research">
-                            <div class="item-card-thumb" data-template="bottleneck"></div>
-                            <div class="item-card-body">
-                                <div class="item-card-meta">
-                                    <span class="chip-pair"><span class="chip chip-ieee">IEEE</span><span class="chip chip-research">Research</span></span>
-                                    <span class="date">Nov 20, 2026</span>
-                                </div>
-                                <h3>SLUICE: FLOPs-Aware Layer Balancing for Pruning at Initialization Under Extreme Sparsities</h3>
-                                <p class="authors"><strong>Mello</strong> et al. <span class="author-role">1st Author</span></p>
-                                <p class="venue">IEEE Big Data Conference 2026</p>
-                                <p class="summary">FLOPs-aware layer balancing for pruning at initialization under extreme sparsities.</p>
-                                <div class="item-card-links">
-                                    <a href="assets/pdfs/SLUICE%20FLOPs-Aware%20Layer%20Balancing%20for%20Pruning%20at%20Initialization%20Under%20Extreme%20Sparsities.pdf" target="_blank">Read Publication &rarr;</a>
-                                    <a href="https://github.com/pauljmello/SLUICE" target="_blank" class="secondary">View Code &rarr;</a>
-                                </div>
-                            </div>
-                        </li>
                         <li class="item-card" data-type="preprint research">
                             <div class="item-card-thumb" data-template="dots"></div>
                             <div class="item-card-body">
@@ -294,6 +273,21 @@
                                 <p class="summary">Pre-print on diffusion inspired pruning for layer-balanced subnetworks.</p>
                                 <div class="item-card-links">
                                     <a href="assets/pdfs/%5BPre-Print%5D%20Diffusion%20Denoised%20Pruning%20Iterative%20Full%20Mask%20Reconstruction%20for%20Sparse%20Layer%20Balanced%20Subnetworks.pdf" target="_blank">Read Report &rarr;</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="item-card" data-type="research">
+                            <div class="item-card-thumb" data-template="reservoir"></div>
+                            <div class="item-card-body">
+                                <div class="item-card-meta">
+                                    <span class="chip chip-research">Research</span>
+                                    <span class="date">Nov 1, 2025</span>
+                                </div>
+                                <h3>Echo State Networks</h3>
+                                <p class="summary">Research on echo state networks and reservoir computing.</p>
+                                <div class="item-card-links">
+                                    <a href="assets/pdfs/%5BESN%20Research%5D%20Echo%20State%20Networks.pdf" target="_blank">Read Report &rarr;</a>
+                                    <a href="https://github.com/pauljmello/Echo-State-Networks" target="_blank" class="secondary">View Code &rarr;</a>
                                 </div>
                             </div>
                         </li>
